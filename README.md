@@ -85,7 +85,7 @@ Happy coding!
 <div align="center">
   
 ----------------------
-> >  <br/> &copy; *by explo*  <br/>  
+> >  <br/> &copy; *by METE Research*  <br/>  
 ----------------------
 
 <details open>
@@ -97,7 +97,7 @@ Happy coding!
 
 <div align="center">
 
-[![Stargazers repo roster for @exploAi/React_Projects](http://reporoster.com/stars/dark/exploAi/React_Projects)](https://github.com/exploAi/React_Projects/stargazers)
+[![Stargazers repo roster for @exploAi/React_Projects](http://reporoster.com/stars/dark/METEResearch/React_Projects)](https://github.com/METEResearch/React_Projects/stargazers)
 
 
 
@@ -107,14 +107,14 @@ Happy coding!
 
 <div align="center" >
 
-[![Forkers repo roster for @exploAi/React_Projects](http://reporoster.com/forks/dark/exploAi/React_Projects)](https://github.com/exploAi/React_Projects/network/members)
+[![Forkers repo roster for @exploAi/React_Projects](http://reporoster.com/forks/dark/METEResearch/React_Projects)](https://github.com/METEResearch/React_Projects/network/members)
 
 </div>
 
 ## Contributors
 
-<a href = "https://github.com/exploAi">
-  <img src = "https://contrib.rocks/image?repo=exploAi/React_Projects"/>
+<a href = "https://github.com/METEResearch">
+  <img src = "https://contrib.rocks/image?repo=METEResearch/React_Projects"/>
 </a>
 
 
@@ -124,12 +124,12 @@ Happy coding!
 
 <a href="https://www.buymeacoffee.com/exploAi"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=exploAi&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00" /></a>
 
-![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/exploAi/React_Projects?style=social)
+![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/METEResearch/React_Projects?style=social)
 
 </div>
 <div align="center">
 
-![GitHub License](https://img.shields.io/github/license/exploAi/React_Projects?style=social)
+![GitHub License](https://img.shields.io/github/license/METEResearch/React_Projects?style=social)
 
 
 
